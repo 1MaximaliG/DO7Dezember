@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="Blatt2Funktionen/Blatt2Funktionen.csproj" Id="f8476f6c-081e-45cf-9e11-1ab24ad5e5e4" />
   <Project Path="DO7Methoden/DO7Methoden.csproj" />
+  <Project Path="enum_strucs/enum_strucs.csproj" Id="fd3fa08b-be23-4945-b64e-7323c3df4b0e" />
 </Solution>
