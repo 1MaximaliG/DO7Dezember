@@ -4,4 +4,6 @@
   <Project Path="DO7Methoden/DO7Methoden.csproj" />
   <Project Path="enum_strucs/enum_strucs.csproj" Id="fd3fa08b-be23-4945-b64e-7323c3df4b0e" />
   <Project Path="OOPBeispiele/OOPBeispiele.csproj" Id="c810f7d1-a319-4752-b908-a5cdbf26913c" />
+  <Project Path="Papier/PapierAufgabe.csproj" Id="4d44f744-1be8-4cf3-83d0-497064080ce7" />
+  <Project Path="TVAufgabe/TVAufgabe.csproj" Id="1aeb1bc1-7cba-404c-811a-c159c5a25ebc" />
 </Solution>
