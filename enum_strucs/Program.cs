@@ -51,12 +51,17 @@ namespace enum_strucs
             eins.Vorname = "Lord";
             eins.Einstellungsdatum = new DateOnly(522, 4, 21);
             eins.Geburtsdatum.Tag = 5;
+
             eins.Geburtsdatum.Monat = Monat.Februar;
             eins.Geburtsdatum.Jahr = 480;
+            
             Console.WriteLine($"{eins.Anrede} {eins.Vorname} {eins.Nachname}");
             Console.WriteLine($"Geboren am: {eins.Geburtsdatum.Tag} {eins.Geburtsdatum.Monat} {eins.Geburtsdatum.Jahr}");
             Console.WriteLine($"in Knechtschaft seit: {eins.Einstellungsdatum}");
             Console.WriteLine(eins);
+
+            
+            
         }
     }
 }
