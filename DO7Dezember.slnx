@@ -6,4 +6,5 @@
   <Project Path="OOPBeispiele/OOPBeispiele.csproj" Id="c810f7d1-a319-4752-b908-a5cdbf26913c" />
   <Project Path="Papier/PapierAufgabe.csproj" Id="4d44f744-1be8-4cf3-83d0-497064080ce7" />
   <Project Path="TVAufgabe/TVAufgabe.csproj" Id="1aeb1bc1-7cba-404c-811a-c159c5a25ebc" />
+  <Project Path="UhrAufgabe/UhrAufgabe.csproj" Id="2ff08296-b59c-46d5-8d5a-1e467062f6ec" />
 </Solution>

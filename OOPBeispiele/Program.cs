@@ -70,9 +70,9 @@ namespace OOPBeispiele
             Console.WriteLine(auto.farbe);
             auto.setMotor("VR6");
             Console.WriteLine(auto.GetMotor());
-            auto.Erstellt();
+            auto.Erstellt(); //Aufruf der Statischen Variable aus dem Objekt
             zwei.Erstellt();
-            Auto.SchonErstellt();
+            Auto.SchonErstellt(); //Aufruf der Statischen Variablen aus der Klasse über die Statische Methode
         }
     }
 }
