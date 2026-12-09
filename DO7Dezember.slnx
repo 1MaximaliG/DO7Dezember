@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="Blatt10EnumStruct/Blatt10EnumStruct.csproj" Id="323413ea-a7fc-4a9b-a7f6-8164d81afd2a" />
   <Project Path="Blatt2Funktionen/Blatt2Funktionen.csproj" Id="f8476f6c-081e-45cf-9e11-1ab24ad5e5e4" />
+  <Project Path="DerMensch/DerMensch.csproj" Id="f0432063-7694-4030-b4a4-d257018b31d1" />
   <Project Path="DO7Methoden/DO7Methoden.csproj" />
   <Project Path="enum_strucs/enum_strucs.csproj" Id="fd3fa08b-be23-4945-b64e-7323c3df4b0e" />
   <Project Path="FahrradAufgabe/FahrradAufgabe.csproj" Id="6fe6cda0-d72a-4b18-b009-039ead5ffd7d" />
