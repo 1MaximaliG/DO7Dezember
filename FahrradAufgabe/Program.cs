@@ -21,17 +21,19 @@
         {
             if (_reifenHeile && Random.Shared.Next(10) == 0)
             {
-                _reifenHeile = false;
-                Console.WriteLine("Pffff... Platten!");
-                Anhalten();
+                    _reifenHeile = false;
+                    Console.WriteLine("Pffff... Platten!");
+                    Anhalten();
             }
 
             if (_reifenHeile)
             {
                 _geschwindigkeit += 5 * _gang;
-                if (_geschwindigkeit > _maxGeschwindigkeit)
-                    _geschwindigkeit = _maxGeschwindigkeit;
+            //_geschwindigkeit += 5;
+            if (_geschwindigkeit > _maxGeschwindigkeit)
+                _geschwindigkeit = _maxGeschwindigkeit;
             }
+            Console.WriteLine("Bin Jetzt schneller: "+ _geschwindigkeit);
         }
         public void Bremse()
         {
@@ -40,6 +42,7 @@
             {
                 _geschwindigkeit = 0;
             }
+            Console.WriteLine("Bin Jetzt langsamer: " + _geschwindigkeit);
         }
         public void Anhalten()
         {
@@ -51,7 +54,8 @@
                 Console.WriteLine($"Das {_farbe} Fahrrad ({_größe} Zoll) fährt mit {_geschwindigkeit:F1} km/h.");
             else
                 Console.WriteLine($"Das {_farbe} Fahrrad ({_größe} Zoll) steht.");
-            if(!_reifenHeile)
+
+            if (!_reifenHeile)
                 Console.WriteLine("Der Reifen ist Platt.");
         }
         public void HochSchalten()
@@ -67,7 +71,11 @@
         public void Repariere()
         {
             _reifenHeile = true;
-            
+
+        }
+        public bool Kaputt()
+        {
+            return !_reifenHeile;
         }
     }
     internal class Program
@@ -106,6 +114,17 @@
             zwei.HochSchalten();
             zwei.TrittSchneller();
             zwei.Info();
+
+            for(int i = 0; i< 100; i++)
+            {
+                eins.TrittSchneller();
+                if (eins.Kaputt())
+                {
+                    Console.WriteLine($"Nach {i} Tritten hatte das Fahrrad einen Platten.");
+                    eins.Repariere();
+                    i = 0;
+                }
+            }
         }
     }
 }
